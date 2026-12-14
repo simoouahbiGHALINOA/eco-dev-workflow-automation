@@ -80,3 +80,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-dev-workflow-automation) | [README](https://github.com/simoouahbiGHALINOA/eco-dev-workflow-automation#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-dev-workflow-automation/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🤖 Dev Workflow Automation
+
+**About 🧠:** Dev Workflow Automation is an ECO-SYS project concept 🔁 for AI-assisted engineering, documented in a dedicated repository.
+
+⚙️ **Website:** [https://simoouahbighalinoa.github.io/eco-dev-workflow-automation/](https://simoouahbighalinoa.github.io/eco-dev-workflow-automation/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧁
+
+🐢 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
